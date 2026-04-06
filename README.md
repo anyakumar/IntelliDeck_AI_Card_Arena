@@ -1,16 +1,111 @@
-# React + Vite
+# 🎮 IntelliDeck AI Card Arena (NeuroDeck)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An intelligent AI-powered card game built with React and Vite. Challenge the AI in an engaging card battle experience with dynamic difficulty levels and sophisticated AI reasoning.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **AI-Powered Gameplay** - Challenge the IntelliDeck AI with multiple difficulty strategies
+- **Real-Time Animations** - Smooth card animations and transitions using Framer Motion
+- **Sound Effects** - Immersive audio feedback for game actions
+- **Game State Management** - Robust state handling with undo/redo capabilities
+- **AI Reasoning Panel** - View the AI's decision-making process
+- **Spectator Mode** - Watch games between players
+- **Customizable Settings** - Adjust game audio, deck, and difficulty settings
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+- Node.js (v16+)
+- npm or yarn
 
-## Expanding the ESLint configuration
+### Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+```bash
+git clone https://github.com/anyakumar/IntelliDeck_AI_Card_Arena.git
+cd NeuroDeck
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+The game will be available at `http://localhost:5173/`
+
+## 📦 Building
+
+Build the project for production:
+```bash
+npm run build
+```
+
+Preview the production build locally:
+```bash
+npm run preview
+```
+
+## 🏗️ Project Structure
+
+```
+src/
+├── components/         # React UI components
+│   ├── GameBoard.jsx   # Main game display
+│   ├── PlayerHand.jsx  # Player's card hand
+│   ├── AIHand.jsx      # AI's card hand
+│   ├── StartScreen.jsx # Game start screen
+│   ├── EndScreen.jsx   # Game end screen
+│   ├── SettingsPanel.jsx # Game settings
+│   ├── AIReasoningPanel.jsx # AI decision display
+│   └── ...
+├── game/               # Game logic and AI
+│   ├── aiEngine.js     # AI decision-making engine
+│   ├── gameEngine.js   # Core game rules
+│   ├── cardData.js     # Card definitions
+│   └── stateManager.js # Game state management
+├── utils/              # Utility functions
+│   ├── ai.js           # AI strategy implementation
+│   ├── gameLogic.js    # Game utility functions
+│   └── soundManager.js # Audio management
+├── audio/              # Audio assets
+├── assets/             # Image and media files
+└── App.jsx             # Main app component
+```
+
+## 🎯 How to Play
+
+1. **Start a Game** - Choose your difficulty level against the AI
+2. **Play Cards** - Select cards from your hand that match the board
+3. **Special Actions** - Use action cards strategically
+4. **Color Picker** - Choose colors for wild cards
+5. **Win** - Be the first to play all your cards!
+
+## 🤖 AI Difficulty Levels
+
+- **Easy** - Basic strategy with limited lookahead
+- **Medium** - Balanced strategy with card evaluation
+- **Hard** - Advanced AI with complex decision trees
+
+## 🛠️ Tech Stack
+
+- **React 18** - UI framework
+- **Vite** - Lightning-fast build tool
+- **Framer Motion** - Animation library
+- **JavaScript (ES6+)** - Core language
+
+## 📝 License
+
+This project is open source and available under the MIT License.
+
+## 👤 Author
+
+**Anya Kumar**
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the issues page or submit a pull request.
